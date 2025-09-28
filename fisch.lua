@@ -1,5 +1,5 @@
-if getgenv().IsLoaded then warn("[ Somtum Hub ] : Already executed!") return end
-getgenv().IsLoaded = true
+if getgenv().SomtumHub then warn("[ Somtum Hub ] : Already executed!") return end
+getgenv().SomtumHub = true
 
 if not game:IsLoaded() then
     game.Loaded:Wait()
